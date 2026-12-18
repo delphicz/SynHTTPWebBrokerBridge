@@ -282,8 +282,9 @@ check a real Swagger UI in a browser).
 **Files**
 - `SynWebTest.log` – log of all runs; result lines start with `RESULT`.
 - `SynWebTest.csv` – one line per load run (engine, TLS, scenario, threads, req/s, latencies).
-- `cert\server.crt`, `cert\server.key` – self-signed test certificate for `localhost` / `127.0.0.1`,
-  key password `test`; `cert\make-cert.cmd` creates a new one (requires `openssl` in `PATH`).
+- `cert\make-cert.cmd` – creates the self-signed test certificate `cert\server.crt` / `cert\server.key`
+  for `localhost` / `127.0.0.1`, key password `test` (requires `openssl` in `PATH`). Run it once
+  before the HTTPS tests; the certificate is not part of the repository.
 - OpenSSL 3 DLLs next to the exe.
 
 **Notes**
@@ -379,7 +380,7 @@ bridge; a ~900 kB `swagger.json` was served on every run.
 ## License
 
 BSD 3-Clause License (the same terms as Ararat Synapse), Copyright (c) 2026, Radek Cervinka,
-delphi.cz – see [LICENSE](../LICENSE).
+delphi.cz – see [LICENSE](LICENSE).
 
 Third-party components keep their own licenses: Ararat Synapse (BSD-style, Lukas Gebauer),
 OpenSSL (Apache License 2.0); Indy and TaurusTLS are used only by the test program.
